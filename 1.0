@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int arr[] = {17, 13, 14, 8};
+    int n = 4;
+    int cem = 0;
+
+    for (int i = 0; i < n; i++) {
+        cem += arr[i];
+    }
+
+    cout << "Massivin elementleri: 17, 13, 14, 8" << endl;
+    cout << "Elementlerin cemi: " << cem << endl;
+
+    return 0;
+}
